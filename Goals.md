@@ -3,7 +3,7 @@
 * Produce a YAML 2.0 language.
 * Produce a test suite that acts as a working specification.
 * Produce at least one full-stack implementation in every supported language.
-** Support at least: Ruby, Python, Perl, PHP, JavaScript and Java.
+    * Support at least: Ruby, Python, Perl, PHP, JavaScript and Java.
 * Produce a YAML 2.0 `libyaml` parser/emitter library.
 * Produce a YAML 2.0 compliant YPath implementation.
 * Produce an Open Source book about the YAML language and toolchain.
