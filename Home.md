@@ -2,4 +2,9 @@
 
 **YAML2** is the code name for an effort to revitalize the YAML serialization language.
 
+NOTE: This wiki is just getting bootstrapped. Don't be surprised if things seem sparse. Nothing is in stone. Jump in and do something good!
+
+## Important Links
+
 * [YAML2 Goals](Goals)
+* [YAML2 People](People)
