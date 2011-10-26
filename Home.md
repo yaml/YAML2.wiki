@@ -6,5 +6,5 @@ NOTE: This wiki is just getting bootstrapped. Don't be surprised if things seem 
 
 ## Important Links
 
-* [YAML2 Goals](Goals)
-* [YAML2 People](People)
+* [YAML2 Goals](wiki/Goals)
+* [YAML2 People](wiki/People)
