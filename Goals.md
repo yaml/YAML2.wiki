@@ -15,7 +15,7 @@
     * Keep full JSON compatibility.
     * Keep readability.
 * Lose the bad parts.
-    * ...?
+    * Shed complexity.
 
 ## Community Goals:
 
