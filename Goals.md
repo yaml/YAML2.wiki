@@ -10,12 +10,10 @@
 
 ## YAML2 Language Goals:
 
-* Improve YAML by making it simpler.
-* Keep the good parts.
-    * Keep full JSON compatibility.
-    * Keep readability.
-* Lose the bad parts.
-    * Shed complexity.
+* Keep the [Good Parts](GoodParts).
+    * Keep JSON compatibility.
+* Lose the [Bad Parts](BadParts).
+    * Improve YAML by making it simpler.
 
 ## Community Goals:
 
