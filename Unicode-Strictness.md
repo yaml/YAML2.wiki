@@ -1,3 +1,5 @@
+[William Spitzak](William Spitzak) proposed:
+
 PLEASE!!! This is the main reason we cannot use unaltered YAML:
 
 SUPPORT FOR INVALID UTF-8 AND UTF-16
@@ -17,3 +19,16 @@ In addition invalid UTF-16 must also be supported. Support of invalid UTF-16 is 
 1. The backslash escape of \uNNNN for NNNN in the range 0xD800..0xDFFF represents a "raw UTF-16 code unit".
 2. An api that requests UTF-16 or other 16-bit code units will get these codes unchanged.
 3. An api that requests bytes will get 3 for each of these, these three bytes match the encoding you get from UTF-8 if you extend it to these invalid code points.
+
+---
+[Devin Jeanpierre](Devin-Jeanpierre) commented:
+
+Mixing byte data into what is ostensibly unicode seems like a bad
+idea. Either have a particular part of the document be unicode, or
+bytes, not both.
+
+That said, if you mix unicode and bytes in the same file, it ceases to
+be exactly readable in a standard text editor. So I don't like that
+either. Maybe two separate types of YAML file (text /
+binary/compressed)? more than one protocol has had a "binary" version
+made of it.
