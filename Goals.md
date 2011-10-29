@@ -3,17 +3,17 @@
 * Produce a YAML 2.0 language.
 * Produce a test suite that acts as a working specification.
 * Produce at least one full-stack implementation in every supported language.
-    * Support at least: Ruby, Python, Perl, PHP, JavaScript and Java.
+  * Support at least: Ruby, Python, Perl, PHP, JavaScript and Java.
 * Produce a YAML 2.0 `libyaml` parser/emitter library.
 * Produce a YAML 2.0 compliant YPath implementation.
 * Produce an Open Source book about the YAML language and toolchain.
 
 ## YAML2 Language Goals:
 
-* Keep the [Good Parts](GoodParts).
-    * Keep JSON compatibility.
-* Lose the [Bad Parts](BadParts).
-    * Improve YAML by making it simpler.
+* Keep the [Good Parts](Good-Parts).
+  * Keep JSON compatibility.
+* Lose the [Bad Parts](Bad-Parts).
+  * Improve YAML by making it simpler.
 
 ## Community Goals:
 
