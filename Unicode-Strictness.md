@@ -1,3 +1,5 @@
+This problem is being discussed on the mailing list in the [YAML2 thread](http://sourceforge.net/mailarchive/forum.php?thread_name=CADJiDhuk2YLwNGw95WK1Lc6cZ4OOx4yZSnmLdVD0oeRyk-CuOw%40mail.gmail.com&forum_name=yaml-core)
+---
 [William Spitzak](William Spitzak) proposed:
 
 PLEASE!!! This is the main reason we cannot use unaltered YAML:
