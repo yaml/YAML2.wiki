@@ -10,3 +10,9 @@ NOTE: *This wiki is just getting bootstrapped. Don't be surprised if things seem
 * [YAML2 People](wiki/People)
 * [YAML Stack](wiki/Stack)
 * [YAML Implementations](wiki/Implementations)
+
+---
+
+## YAML 2.0 Proposals
+
+* [Folded Block Scalars](Folded-Block-Scalars)
