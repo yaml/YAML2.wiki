@@ -9,8 +9,6 @@ Folded Block Scalars should be removed from the language. They offer almost no a
 
 NOTE: We should write some tests to see which implementations get this right. 
 
-----
-
 ## Tests
 
 This:
@@ -36,8 +34,6 @@ Produces:
     {"x": "foo\n bar\nbaz\n"}
 
 That is probably to precious. It uses a wiki-ish syntaxism that doesn't belong in YAML. No emitter would produce it. And no human would remember how it works. So it is not useful.
-
-----
 
 ## Proposal to replace folded with new quoting rules
 
