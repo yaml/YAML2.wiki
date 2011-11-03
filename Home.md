@@ -13,8 +13,8 @@ NOTE: *This wiki is just getting bootstrapped. Don't be surprised if things seem
 
 ## YAML 2.0 Proposals
 
-* [Folded Block Scalars](Folded-Block-Scalars)
-* [1024 Limit](1024-Limit)
-* [Literal Block Scalars](Literal-Block-Scalars)
-* [Document Separation](Document-Separation)
-* [TAG URI Format](TAG-URI-Format)
+* [Folded Block Scalars](wiki/Folded-Block-Scalars)
+* [1024 Limit](wiki/1024-Limit)
+* [Literal Block Scalars](wiki/Literal-Block-Scalars)
+* [Document Separation](wiki/Document-Separation)
+* [TAG URI Format](wiki/TAG-URI-Format)
