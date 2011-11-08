@@ -34,3 +34,6 @@ be exactly readable in a standard text editor. So I don't like that
 either. Maybe two separate types of YAML file (text /
 binary/compressed)? more than one protocol has had a "binary" version
 made of it.
+
+----
+daxim comments: [UTF-8b](UTF-8b is http://www.nntp.perl.org/group/perl.perl5.porters/;msgid=A8767ACF-E6A0-498A-B402-54A12D26523B@activestate.com) is for binary in UTF-8.
