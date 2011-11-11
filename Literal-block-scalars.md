@@ -1,4 +1,4 @@
-NOTE: This page was blank, so I am not sure what it's intent is. I am going to add an idea to it that I think the title indicates it could be. If that isn't the intent, then please copy the following to another page. Thanks.
+<b>NOTE: This page was blank, so I am not sure what it's intent is. I am going to add an idea to it that I think the title indicates it could be. If that isn't the intent, then please copy the following to another page. Thanks.</b>
 
 YAML default block scalar should be a literal block. Past discussions have supported the idea the ultimately the consuming application should have advantage. As such, the consuming application can format a scaler as needed. Folding, for instance, can be achieve by a simple processing function in-app. Technically it is thus not even necessary for YAML to have any other block formats.
 
