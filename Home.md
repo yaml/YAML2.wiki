@@ -6,15 +6,15 @@ NOTE: *This wiki is just getting bootstrapped. Don't be surprised if things seem
 
 ## Starting Points
 
-* [YAML2 Goals](/yaml/YAML2/wiki/Goals)
-* [YAML2 People](/yaml/YAML2/wiki/People)
-* [YAML Stack](/yaml/YAML2/wiki/Stack)
-* [YAML Implementations](/yaml/YAML2/wiki/Implementations)
+* [YAML2 Goals](Goals)
+* [YAML2 People](People)
+* [YAML Stack](Stack)
+* [YAML Implementations](Implementations)
 
 ## YAML 2.0 Proposals
 
-* [Folded Block Scalars](/yaml/YAML2/wiki/Folded-Block-Scalars)
-* [1024 Limit](/yaml/YAML2/wiki/1024-Limit)
-* [Literal Block Scalars](/yaml/YAML2/wiki/Literal-Block-Scalars)
-* [Document Separation](/yaml/YAML2/wiki/Document-Separation)
-* [TAG URI Format](/yaml/YAML2/wiki/TAG-URI-Format)
+* [Folded Block Scalars](Folded-Block-Scalars)
+* [1024 Limit](1024-Limit)
+* [Literal Block Scalars](Literal-Block-Scalars)
+* [Document Separation](Document-Separation)
+* [TAG URI Format](TAG-URI-Format)
