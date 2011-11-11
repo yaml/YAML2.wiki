@@ -90,3 +90,11 @@ This means that when you have a folded paragraph, you don't need to put the firs
 Looks great! We have completely obviated any usefulness of the folded scalar form.
 
 Getting rid of the folded form that nobody really understands, will be a good move for YAML, whose detractors think it is too complicated.
+
+## Comments
+
+At first read, your conclusion seems like a nice one. But then that trailing quote strikes me as out of place relative the the first, and I start to wonder did we really gain anything in this trade.
+I also want to ask how this picture might change if YAML adopts the literal format as the default format.
+
+
+
