@@ -6,7 +6,7 @@ NOTE: *This wiki is just getting bootstrapped. Don't be surprised if things seem
 
 ## Starting Points
 
-* [YAML2 Goals](Goals)
+* [YAML2 Goals](wiki/Goals)
 * [YAML2 People](People)
 * [YAML Stack](Stack)
 * [YAML Implementations](Implementations)
