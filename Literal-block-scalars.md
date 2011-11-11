@@ -4,7 +4,7 @@ YAML default block scalar should be a literal block. Past discussions have suppo
 
 Also, YAML is not a markup language (by it's very definition!) and folding text suggests the needs of markup language rather the a serialization language.
 
-Of course there are times when folding is desirable. Per the [[Floeded Block Scalars]] page, I think using a single `"` character as the folding indicator is very intuitive by comparison to the current `>` indicator, for the simple reason that it is akin the form of single-line scalar. We just drop the trailing quote b/c indention suffices. e.g.
+Of course there are times when folding is desirable. Per the [[Folded Block Scalars]] page, I think using a single `"` character as the folding indicator is very intuitive by comparison to the current `>` indicator, for the simple reason that it is akin the form of single-line scalar. We just drop the trailing quote b/c indention suffices. e.g.
 
 ```
 folded paragraph: "
