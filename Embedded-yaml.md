@@ -18,7 +18,7 @@ But this a very superficial type of integration. It could be taken a step furthe
     ...
 ```
 
-But this really isn't much different from using a HERE doc, so why bother? Again, take anther step I purpose an embedded evaluation syntax.
+But this really isn't much different from using a HERE doc, so why bother? Taking another step I purpose an embedded evaluation syntax.
 
 ```ruby
   a = 1
@@ -28,5 +28,7 @@ But this really isn't much different from using a HERE doc, so why bother? Again
     b: <-{ a + a }
     ...
 ```
+
+Notice that this is not as simple a string interpolation. The actual return value of the evaluation is serialized into the YAML.
 
 This would be part of the specification specifically for embedded applications.
