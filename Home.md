@@ -18,3 +18,4 @@ NOTE: *This wiki is just getting bootstrapped. Don't be surprised if things seem
 * [Literal Block Scalars](/yaml/YAML2/wiki/Literal-Block-Scalars)
 * [Document Separation](/yaml/YAML2/wiki/Document-Separation)
 * [TAG URI Format](/yaml/YAML2/wiki/TAG-URI-Format)
+* [[Embedded YAML]]
