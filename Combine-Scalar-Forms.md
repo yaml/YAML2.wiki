@@ -94,3 +94,11 @@ We can specify extra trailing newlines as such:
 ## Double-Quoted
 
 Double-quoted works the same as single-quoted above, except that it supports the current double-quoting escapes. This actually adds a whole new ability to YAML. Now you can use YAML's rich escaping capabilities with the benefits of literal and folding.
+
+## Rationale for the Changes
+
+Folded block scalars (`>`) actually have really weird semantics and probably not fully understood (let alone used) by anyone other than YAML implementors. The folding properties already exist in the quoted and unquoted forms. So really the folded form serves no good purpose and should be abandoned.
+
+Assuming we get rid of folded, it makes literal (`|`) stick out like a sore thumb. No other language uses `|` or `>` as a quoting mechanism.
+
+So we overload the semantics of the quotes a little. It makes YAML seem more normal, and actually makes the language more expressive than before. Cheers.
