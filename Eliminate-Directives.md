@@ -29,7 +29,7 @@ We don't need two different document separators:
     - bar
     ...
 
-In the wild, `---` is very common and `...` is less not. We can just use the former, but we should change the semantics to mean "just a separator".
+In the wild, `---` is very common and `...` is not. We can just use the former, but we should change the semantics to mean "just a separator".
 
 Currently, this stream:
 
