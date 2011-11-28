@@ -80,7 +80,7 @@ Three things have happened above:
 
 We can specify extra trailing newlines as such:
 
-    1: |
+    1: |+
       \ / /\ |\/||
        | /--\|  ||__
     2: '
