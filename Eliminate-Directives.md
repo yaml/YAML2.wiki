@@ -11,7 +11,7 @@ YAML documents have never been able to truly stand on their own. Any processor c
 
 We should embrace the concept that the true meaning of a YAML document is always a combination of the content of the document and the schema (ie processor) it is loaded with.
 
-If that is the case, then YAML version and tag mappings are just two of the myriad configuration options, and they need to no be a part of the language.
+If that is the case, then YAML version and tag mappings are just two of the myriad configuration options, and they need to not be a part of the language.
 
 In the wild, directives are rarely used. As we embark on the process of defining new schema and formatting languages for YAML, we should make the linking of them to YAML documents be an external exercise.
 
