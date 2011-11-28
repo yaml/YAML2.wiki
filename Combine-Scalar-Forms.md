@@ -4,13 +4,13 @@ This proposal is about reducing this number to 3 without losing anything in wide
 
 ## Plain
 
-The new plain scalar is an unquoted string of the characters in the YAML character set that conform to the same restrictions that the current plain forms do. We add the restriction that a plain form doesn't not contain newline characters, in other words a plain scalar is always on a single line.
+The new plain scalar is an unquoted string of the characters in the YAML character set that conform to the same restrictions that the current plain forms do. We add the restriction that a plain form doesn't not contain newline characters, in other words a plain scalar is always on a single-line.
 
 We also should consider lifting the restrictions on starting character limitations. For instance `%` can almost always be allowed, since it only indicates a directive in very specific contexts.
 
-## Single Quoted
+## Single-Quoted
 
-In flow context and in block mapping keys, single quoted scalars are parsed under the current rules.
+In flow context and in block mapping keys, single-quoted scalars are parsed under the current rules.
 
 In block context (but not in a key) we change things a bit. The idea is to leave stuff that would exist in real world YAML today, while taking some forms that would not exist and changing the semantics to get want we want. Namely, flow and literal support.
 
@@ -52,7 +52,7 @@ YAML 1 folding puts a space before and after foo, but this would simply not exis
       '
     V: "\\ / /\\ |\\/||\n| /--\\|  ||__\n"
 
-So a leading single quote followed by a newline means we parse with literal semantics. This is a good start but the final single-quote is distracting and we don't need it. We know when a block level scalar ends from indentation:
+So a leading single-quote followed by a newline means we parse with literal semantics. This is a good start but the final single-quote is distracting and we don't need it. We know when a block level scalar ends from indentation:
 
     1: |
       \ / /\ |\/||
@@ -86,10 +86,10 @@ We can specify extra trailing newlines as such:
     2: '
       \ / /\ |\/||
        | /--\|  ||__
-    
+
       '
     V: "\\ / /\\ |\\/||\n| /--\\|  ||__\n\n"
 
-## Double Quoted
+## Double-Quoted
 
-Double quoted works the same as single quoted above, except that it supports the current double quoting escapes. This actually adds a whole new ability to YAML. Now you can use YAML's rich escaping capabilities with the benefits of literal and folding.
+Double-quoted works the same as single-quoted above, except that it supports the current double-quoting escapes. This actually adds a whole new ability to YAML. Now you can use YAML's rich escaping capabilities with the benefits of literal and folding.
