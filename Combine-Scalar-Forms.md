@@ -91,9 +91,20 @@ We can specify extra trailing newlines as such:
       '
     V: "\\ / /\\ |\\/||\n| /--\\|  ||__\n\n"
 
+In order to used for literals, we have to make it true that single quotes don't need to be escaped. Luckily, we have asserted that indentation terminates the scalar, so we don't need to escape the quote. Since we still allow/remove the a closing quote, if a scalar ends in a quote, we just have to add a closing quote.
+
+    1: '- I can''t believe it
+        ends with a '''
+    2: '- I can't believe it
+        ends with a ''
+    V: "- I can't believe it ends with a '"
+
+
 ## Double-Quoted
 
 Double-quoted works the same as single-quoted above, except that it supports the current double-quoting escapes. This actually adds a whole new ability to YAML. Now you can use YAML's rich escaping capabilities with the benefits of literal and folding.
+
+Note that it is not longer required to escape a double quote with `\"`.
 
 ## Rationale for the Changes
 
