@@ -26,7 +26,7 @@ Any API to a YAML-reading library that retrieves a scalar in UTF-16 encoding wou
 
 Any API to a YAML-reading library that retrieves a scalar as UTF-8 will turn each of these into three bytes, using the obvious UTF-8 encoding of the values.
 
-Any API to a YAML-reading library that retrieves a scalar as UTF-16 will turn each of these into the exactly matching Unicode code point.
+Any API to a YAML-reading library that retrieves a scalar as UTF-32 will turn each of these into the exactly matching Unicode code point.
 
 A YAML-reading library _may_ provide an API that returns the offsets into the returned scalars that all raw code units are so that a reader may do some other action with these escapes.
 
