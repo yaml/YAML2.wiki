@@ -18,3 +18,17 @@ A YAML-reading library _may_ provide an API that returns the offsets into the re
 
 It is possible to arrange several \xNN sequences in a row so that the bytes form a valid UTF-8 encoded character. I think this should, technically, be invalid YAML input. However implementations are unlikely to detect this and are allowed to interpret it as _either_ the same as \uNNNN for the matching character, or preserve the individual \xNN values. These rules allow an implementation to use UTF-8 internally, while not requiring it.
 
+### Proposed changes to quoted scalars for invalid UTF-16
+
+It is only possible to place invalid UTF-16 in a scalar by using the double-quoted notation. My proposal is to alter the meaning of \uNNNN where NNNN is in the range 0xD800 through 0xDFFF from being an invalid sequence to being a "raw code unit" value. The meaning of all other \uNNNN values is unchanged.
+
+Any API to a YAML-reading library that retrieves a scalar in UTF-16 encoding would get exactly these word values, placed between the adjacent UTF-16 encoded characters or other raw code units.
+
+Any API to a YAML-reading library that retrieves a scalar as UTF-8 will turn each of these into three bytes, using the obvious UTF-8 encoding of the values.
+
+Any API to a YAML-reading library that retrieves a scalar as UTF-16 will turn each of these into the exactly matching Unicode code point.
+
+A YAML-reading library _may_ provide an API that returns the offsets into the returned scalars that all raw code units are so that a reader may do some other action with these escapes.
+
+It is possible to arrange two \uNNNN sequences in a row so that they form a valid UTF-16 encoded character. An implementation _must not_ interpret this as the matching \U00NNNNNN character. For instance the UTF-8 API must return 6 bytes, not 4, for this pair. This rule is necessary to allow a YAML output routine to be able to write arbitrary UTF-8 without excessive complexity in the quoting rules.
+
