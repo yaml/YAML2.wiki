@@ -32,3 +32,10 @@ A YAML-reading library _may_ provide an API that returns the offsets into the re
 
 It is possible to arrange two \uNNNN sequences in a row so that they form a valid UTF-16 encoded character. An implementation _must not_ interpret this as the matching \U00NNNNNN character. For instance the UTF-8 API must return 6 bytes, not 4, for this pair. This rule is necessary to allow a YAML output routine to be able to write arbitrary UTF-8 without excessive complexity in the quoting rules.
 
+### Invalid encodings in YAML files
+
+The YAML spec should state that invalid UTF-8 or UTF-16 in the input file is a parsing error.
+
+However if an implementation decides (perhaps with an option switch) to not produce such errors, it _must_ interpret each invalid UTF-8 byte exactly the same as \xNN notation described above, and invalid UTF-16 words exactly the same as \uNNNN notation described above.
+
+Such an option is useful to read YAML files produced by code that did not correctly quote it, or to make very light-weight YAML parsers.
