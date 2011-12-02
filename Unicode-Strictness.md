@@ -39,5 +39,12 @@ made of it.
 
 The proposal does not use any bytes other than the '\', 'x', 'u', and 0-9 and A-F and a-f. These are all ASCII characters and the YAML files are still valid encodings.
 
+---
+Some minor questions by [Dennis Lissov](tanriol)
+
+* Is the suggestion to use the standard scalar forms, making these to produce either a string or a byte sequence depending on the presence of invalid Unicode?
+* Does it play well with encoding changes? As a user I'd assume being able to transcode YAML documents from utf16 into utf8 and the other way round with iconv-like utility without any changes in the actual data. Is this assumption still valid?
+* And generally, may arbitrary byte sequences be safely stored in these and retreived exactly as-is with no utf8/utf16 transcoding issues?
+
 ----
 daxim comments: [UTF-8b](UTF-8b is http://www.nntp.perl.org/group/perl.perl5.porters/;msgid=A8767ACF-E6A0-498A-B402-54A12D26523B@activestate.com) is for binary in UTF-8.
