@@ -2,9 +2,15 @@
 
 Current YAML prevents the use of UTF-8 in any byte-oriented interface if there is any possibility that a byte string will be needed that is not a valid UTF-8 encoding. This is _always_ true if the system being controlled does not enforce valid UTF-8, in particular systems that wish to transition from older encodings (so existing data is almost always not going to be valid UTF-8). Of particular concern are filenames on Unix/Linux systems.
 
-All proposed "solutions" are all equivalent to "double encoding" the UTF-8, which actually produces (to a reader of the YAML file) ISO-8859-1 encoding. This will mean that strings that are real UTF-8 will be unreadable in the YAML file, while strings that happen to be ISO-8859-1 _will_ be readable! This is exactly counter-productive if the purpose is to try to transition _to_ Unicode, as it makes Unicode unreadable, while making the legacy encoding readable and thus encouraging it's use!
-
 There are exactly equivalent problems for invalid UTF-16, at least in the official YAML spec. However due to the knowledge that such sequences can physically exist by Windows programmers, most (all?) implementations of YAML support this in various ways. There needs to be official support for invalid UTF-16 as well, and any design should be compatible with existing implementations.
+
+### What is wrong with all proposed "solutions"
+
+All proposed solutions involve storing the data in a different form than other strings. Either _all_ instances are stored encoded into a scalar, or a tag is used. A tag is a complex subject that many users of YAML who just need strings and numbers would otherwise not need to get into. This is also a misleading use of a tag, as the resulting data type is the same. YAML does not require a special tag to put NaN or infinity into a floating point constant, so there already exist examples where "invalid data" is allowed to be quoted without a different data type.
+
+The parser for this tagged data is not under YAML's control. This will prevent standardization. It also makes if far too easy for users to make mistakes, perhaps designing a quoting mechanism that cannot allow all possible strings. Many of the designs by users have the effect of making _all_ non-ASCII characters unreadable, and unreadable text is _exactly_ contrary to YAML's design goals! One popular solution has the unfortunate result of not only making Unicode text unreadable, but also making ISO-8859-1 encoding in the bytes readable, thus encouraging the use of a legacy encoding!
+
+Making UTF-8 into a second-hand citizen, and making it hard for users to use without knowing extremely complex portions of YAML such as "tags", is a result that is _exactly_ counter-productive, in that it strongly discourages use of Unicode! YAML should not be doing this.
 
 ### Proposed changes to quoted scalars for invalid UTF-8
 
