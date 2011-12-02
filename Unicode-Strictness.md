@@ -35,5 +35,9 @@ either. Maybe two separate types of YAML file (text /
 binary/compressed)? more than one protocol has had a "binary" version
 made of it.
 
+[Bill Spitzak] reply:
+
+The proposal does not use any bytes other than the '\', 'x', 'u', and 0-9 and A-F and a-f. These are all ASCII characters and the YAML files are still valid encodings.
+
 ----
 daxim comments: [UTF-8b](UTF-8b is http://www.nntp.perl.org/group/perl.perl5.porters/;msgid=A8767ACF-E6A0-498A-B402-54A12D26523B@activestate.com) is for binary in UTF-8.
