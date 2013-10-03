@@ -342,3 +342,16 @@ development:
 
 </td></tr>
 </tbody></table>
+
+[Base60 craziness](https://gist.github.com/ingydotnet/6815655)
+
+```sh
+> ruby -e 'require "yaml"; puts YAML.load("--- 8:30\n")'
+30600
+> perl -E 'use YAML::XS; say Load "--- 8:30\n"'
+8:30
+> python -c 'import yaml; print yaml.load("--- 8:30\n")'
+510
+> node -e 'console.log(require("js-yaml").load("--- 8:30\n"))'
+510
+```
