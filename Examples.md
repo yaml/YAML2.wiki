@@ -287,3 +287,42 @@ Stack:
     code: |-
       foo = bar
 ```
+```yaml
+default: &default
+  adapter: frontbase
+  host: localhost
+  username: <%= app_name %>
+  password: ''
+
+development:
+  <<: *default
+  database: <%= app_name %>_development
+### PARSED AS
+---
+!!map {
+  ? !!str "default"
+  : !!map {
+    ? !!str "adapter"
+    : !!str "frontbase",
+    ? !!str "host"
+    : !!str "localhost",
+    ? !!str "password"
+    : !!str "",
+    ? !!str "username"
+    : !!str "<%= app_name %>",
+  },
+  ? !!str "development"
+  : !!map {
+    ? !!str "adapter"
+    : !!str "frontbase",
+    ? !!str "database"
+    : !!str "<%= app_name %>_development",
+    ? !!str "host"
+    : !!str "localhost",
+    ? !!str "password"
+    : !!str "",
+    ? !!str "username"
+    : !!str "<%= app_name %>",
+  },
+}
+```
