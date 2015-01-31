@@ -10,7 +10,7 @@ Thus while we may have "Standard YAML", we should also extend a child standard/r
 
 # embedded YAML (eYAML) - What is it?
 
-Embedded YAML is a stripped down YAML parser, that supports at the minimum the same datatypes that also exist within JSON. But should be extendable to include as much advance YAML features as needed. 
+Embedded YAML is a barest of minimum YAML parser, that supports at the minimum the same datatypes that also exist within JSON, with very few extra. To keep parser small there is "one true way" philosophy in force for this (e.g. boolean is true|false only) .
 
 Think about the difference between Lua and Python.
 
@@ -22,7 +22,9 @@ Such parser if it has the ability to convert to json (shouldn't have to be manda
 
 # core YAML (cYAML)
 
-Unlike eYAML which emphasis on the most minimum syntax, core YAML covers the majority of use cases.
+cYAML is a stripped down YAML parser, that supports at the minimum the same datatypes that also exist within JSON.
+
+Unlike eYAML which emphasis on the most minimum syntax, core YAML covers the majority of use cases. But should be extendable to include as much advance YAML features as required, via a plugin system. 
 
 E.g. In http://yaml.org/type/bool.html
 
