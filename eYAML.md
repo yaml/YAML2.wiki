@@ -35,7 +35,9 @@ E.g. In http://yaml.org/type/bool.html
 
 # standard YAML (sYAML)
 
-Well... this is just the normal yaml specification. Just with a nicer branding name
+Well... this is just the normal yaml specification. Just with a nicer branding name.
+
+**every other profile is a subset of this one**
 
 **tl;dr: complete parser that covers the 100% of use cases** 
 
