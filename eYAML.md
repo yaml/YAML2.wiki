@@ -17,3 +17,11 @@ Think about the difference between Lua and Python.
 For datatypes that YAML doesn't recognise, it should skip the entry and notify the parent program of an unknown entry in the YAML document. 
 
 Such parser if it has the ability to convert to json (shouldn't have to be mandatory however, but should be encouraged), should follow the recommendation in this page about [converstion from YAML to JSON](https://github.com/yaml/YAML2/wiki/YamlToJSON), and allow for two modes. One for lossless conversion of datatypes from YAML to json, and another for cleaner more compact (at the cost of stripping out comments, and unknown datatypes).
+
+# Any other profiles?
+
+Embedded YAML (eYAML) is the lowest common denominator for parsing extremely simple YAML files.
+
+But perhaps there should be other profiles that exist between eYAML and the full standard YAML.
+
+For now... lets just stick to eYAML, and add more to the mix later.
