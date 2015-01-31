@@ -10,7 +10,7 @@ Thus while we may have "Standard YAML", we should also extend a child standard/r
 
 # embedded YAML (eYAML) - What is it?
 
-Embedded YAML is a barest of minimum YAML parser, that supports at the minimum the same datatypes that also exist within JSON, with very few extra. To keep parser small there is "one true way" philosophy in force for this (e.g. boolean is true|false only) .
+Embedded YAML is a barest of minimum YAML parser, that supports at the minimum the same datatypes that also exist within JSON, with very few extra. To keep parser small, the "one true way" philosophy encouraged for this (e.g. boolean is true|false only. Quoted/Unquoted string should still both be supported, since it is painful to keep to one) .
 
 Think about the difference between Lua and Python.
 
