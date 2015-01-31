@@ -21,4 +21,4 @@ NOTE: *This wiki is just getting bootstrapped. Don't be surprised if things seem
 * [[Embedded YAML]]
 * [Invalid UTF](/yaml/YAML2/wiki/Invalid-UTF)
 * [Conversion To JSON Process](/yaml/YAML2/wiki/YamlToJSON/)
-* [embedded YAML - eYAML](/yaml/YAML2/wiki/eYAML)
+* [embedded YAML Profile - eYAML](/yaml/YAML2/wiki/eYAML)
