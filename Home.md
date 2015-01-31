@@ -15,7 +15,7 @@ NOTE: *This wiki is just getting bootstrapped. Don't be surprised if things seem
 * [Folded Block Scalars](/yaml/YAML2/wiki/Folded-Block-Scalars)
 * [[1024 Limit]]
 * [Literal Block Scalars](/yaml/YAML2/wiki/Literal-Block-Scalars)
-* [Document Separation](/yaml/YAML2/wiki/Document-Separation)
+* [[Document Separation]]
 * [[TAG URI Format]]
 * [[Embedded YAML]]
 * [Invalid UTF](/yaml/YAML2/wiki/Invalid-UTF)
