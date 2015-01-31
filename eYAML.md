@@ -8,7 +8,7 @@ The lack of an embedded YAML profile, means that while the YAML specification is
 
 Thus while we may have "Standard YAML", we should also extend a child standard/recommendations specifically aimed towards embedded systems and call it "embedded YAML" (Aka eYAML).
 
-# So what is embedded YAML ?
+# embedded YAML (eYAML) - What is it?
 
 Embedded YAML is a stripped down YAML parser, that supports at the minimum the same datatypes that also exist within JSON. But should be extendable to include as much advance YAML features as needed. 
 
