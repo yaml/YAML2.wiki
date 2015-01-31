@@ -32,6 +32,7 @@ E.g. In http://yaml.org/type/bool.html
 * cYAML : regexp "y|Y|yes|Yes|YES|n|N|no|No|NO|true|True|TRUE|false|False|FALSE|on|On|ON|off|Off|OFF"
 
 **tl;dr: parser that covers the most important 80% of use cases** 
+**Let's aim to get this one, no more than 2 or 3 pages longer than the JSON spec.**
 
 # standard YAML (sYAML)
 
