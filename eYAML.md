@@ -20,6 +20,8 @@ Such parser if it has the ability to convert to json (shouldn't have to be manda
 
 **tl;dr: smaller parser that covers the most important 20% of use cases** 
 
+**Let's aim to get this one, no more than 2 or 3 pages longer than the JSON spec. This needs to be easy to develop for, to be the lowest common denominator YAML.**
+
 # core YAML (cYAML)
 
 cYAML is a stripped down YAML parser, that supports at the minimum the same datatypes that also exist within JSON.
@@ -31,8 +33,7 @@ E.g. In http://yaml.org/type/bool.html
 * eYAML : regexp "true|false"
 * cYAML : regexp "y|Y|yes|Yes|YES|n|N|no|No|NO|true|True|TRUE|false|False|FALSE|on|On|ON|off|Off|OFF"
 
-**tl;dr: parser that covers the most important 80% of use cases** 
-**Let's aim to get this one, no more than 2 or 3 pages longer than the JSON spec.**
+**tl;dr: parser that covers the most important 80% of use cases.** 
 
 # standard YAML (sYAML)
 
