@@ -18,6 +18,15 @@ For datatypes that YAML doesn't recognise, it should skip the entry and notify t
 
 Such parser if it has the ability to convert to json (shouldn't have to be mandatory however, but should be encouraged), should follow the recommendation in this page about [converstion from YAML to JSON](https://github.com/yaml/YAML2/wiki/YamlToJSON), and allow for two modes. One for lossless conversion of datatypes from YAML to json, and another for cleaner more compact (at the cost of stripping out comments, and unknown datatypes).
 
+# core YAML (cYAML)
+
+Unlike eYAML which emphasis on the most minimum syntax, core YAML covers the majority of use cases.
+
+E.g. In http://yaml.org/type/bool.html
+
+* eYAML : regexp "true|false"
+* cYAML : regexp "y|Y|yes|Yes|YES|n|N|no|No|NO|true|True|TRUE|false|False|FALSE|on|On|ON|off|Off|OFF"
+
 # Any other profiles?
 
 Embedded YAML (eYAML) is the lowest common denominator for parsing extremely simple YAML files.
