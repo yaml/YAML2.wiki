@@ -10,7 +10,9 @@ Thus while we may have "Standard YAML", we should also extend a child standard/r
 
 # So what is embedded YAML ?
 
-Embedded YAML is a stripped down YAML parser, that supports at the minimum the same datatypes that also exist within JSON.
+Embedded YAML is a stripped down YAML parser, that supports at the minimum the same datatypes that also exist within JSON. But should be extendable to include as much advance YAML features as needed. 
+
+Think about the difference between Lua and Python.
 
 For datatypes that YAML doesn't recognise, it should skip the entry and notify the parent program of an unknown entry in the YAML document. 
 
