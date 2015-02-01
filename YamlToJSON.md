@@ -50,6 +50,7 @@ e.g.
 }
 ```
 
+edit: JSYNC appears to be a specification that could potentially provide a lossless YAML to JSON encoding method. http://jsync.org/ . If this works, then just recommend this.
 
 # Type Strippers/Transformer
 
