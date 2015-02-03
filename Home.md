@@ -10,6 +10,7 @@ NOTE: *This wiki is just getting bootstrapped. Don't be surprised if things seem
 * [YAML2 People](/yaml/YAML2/wiki/People)
 * [YAML Stack and Schema](/yaml/YAML2/wiki/Stack-and-Schema)
 * [[ People Raging About YAML ]]
+* [[ Who uses it and why? ]]
 
 ## YAML 2.0 Proposals
 
