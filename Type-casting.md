@@ -16,5 +16,5 @@ What if it's like this?
 
 custom datatypes could be then like:
 
-    {d: (!complex) 123+32i ,   e: (!complex) 123/_32 , f: (!complex) 23exp84i }
+    {d: (!complex) 123+32i ,   e: (!complexRad) 123/_32rad , f: (!complexExp) 23exp84i }
 
