@@ -15,6 +15,9 @@ What if it's like this?
     {d: (float) 123 ,   e: (str) 123 , f: (str) Yes }
 
 custom datatypes could be then like:
+    d: (!complex) 123+32i 
+    e: (!complex) 123/_32rad 
+    f: (!complex) 23exp84i
 
     {d: (!complex) 123+32i ,   e: (!complex) 123/_32rad , f: (!complex) 23exp84i }
 
