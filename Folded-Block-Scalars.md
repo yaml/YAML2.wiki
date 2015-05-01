@@ -113,6 +113,12 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 			IF ( newline then `'`) THEN // detects folded-block1 and folded-block2
 				explicitly folded block mode ( indent level specified ) 
 
+			// More experimental proposal 
+			IF ( `'`) THEN // detects NEWLINEPRESERVED-experimental
+				explicitly newline preserved ( indent level specified via `_` )
+				but keep reading at any indent level (even if it's below parent indent level e.g. indent level 0 )
+				keep count of starting '_' characters.
+				Keep reading in until a matching '_' number of characters in it's own line is detected at the right indent level
 			
 		ELSEIF `:` THEN
 			Might be something else! Keep parsing
@@ -143,7 +149,24 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 			fortunately, since newline is ignored
 			the same parsing logic will work for both 
 			folded-block1 and folded-block2
-
+	
+	NEWLINEPRESERVED-experimental:
+	
+		data:text/html::_
+	_____________________________
+	<html>
+	This is for preserving newlines, where the source is all the way at the bottom
+	this make it easier to copy paste codes.
+	
+	Also nicer for QR codes too.
+	
+	Ruleset: `_` count must match beginning and endpoint.
+	</html>
+	_____________________________
+	    
+		otherData: 42
+		otherDat2: lol
+	
 #### Rejected
 
 First one is not needed due to default behaviour. Second one is rather useless (as this page talks about), since it's not much more work to add a ' on the next line (and thus simplyfy indent detection and parsing logic)
