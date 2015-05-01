@@ -114,11 +114,15 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 				explicitly folded block mode ( indent level specified ) 
 
 			// More experimental proposal 
-			IF ( `'`) THEN // detects NEWLINEPRESERVED-experimental
+			IF ( `'` ) THEN // detects NEWLINEPRESERVED-experimental1
 				explicitly newline preserved ( indent level specified via `_` )
 				but keep reading at any indent level (even if it's below parent indent level e.g. indent level 0 )
 				keep count of starting '_' characters.
 				Keep reading in until a matching '_' number of characters in it's own line is detected at the right indent level
+			
+			IF ( NUMBER ) THEN // detects NEWLINEPRESERVED-experimental2
+				read in a specific number of lines as specified by NUMBER
+				good for immutable records
 			
 		ELSEIF `:` THEN
 			Might be something else! Keep parsing
@@ -150,8 +154,7 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 			the same parsing logic will work for both 
 			folded-block1 and folded-block2
 	
-	NEWLINEPRESERVED-experimental:
-	
+	NEWLINEPRESERVED-experimental1:
 		data:text/html::_
 	_____________________________
 	<html>
@@ -162,11 +165,20 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 	
 	Ruleset: `_` count must match beginning and endpoint.
 	</html>
-	_____________________________
-	    
-		otherData: 42
-		otherDat2: lol
+	_____________________________ 
 	
+		otherData: 42
+		
+	NEWLINEPRESERVED-experimental2:
+		data:text/html::4
+	<html>
+	This is for preserving newlines, where the source is all the way at the bottom
+	this make it easier to copy paste codes.
+	</html>
+		otherData: 42
+		otherDat2: lol	
+		
+
 #### Rejected
 
 First one is not needed due to default behaviour. Second one is rather useless (as this page talks about), since it's not much more work to add a ' on the next line (and thus simplyfy indent detection and parsing logic)
@@ -184,6 +196,3 @@ First one is not needed due to default behaviour. Second one is rather useless (
 
 At first read, your conclusion seems like a nice one. But then that trailing quote strikes me as out of place relative the the first, and I start to wonder did we really gain anything in this trade.
 I also want to ask how this picture might change if YAML adopts the literal format as the default format.
-
-
-
