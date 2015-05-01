@@ -16,6 +16,10 @@ I think the first option looks most practical. Less chance of confusion with the
 
 -----
 
+    e: !complex(type:rad)  123/_32 # Looks a bit messy.
+
+-----
+
 It would do us well to note what xml can do that YAML currently cannot do. Below is copied from https://en.wikipedia.org/wiki/YAML
 
 >XML and SDL[edit]
