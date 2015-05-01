@@ -1,6 +1,6 @@
 This may be something to consider as an optional extension. Complex maths support.
 
-    { complexCart: 1+1i, complexPolar: 1/_90oDeg , complexPolar: 1/_0.1oRad }
+    { complexCart: 1+1i, complexPolar: 1/_90Deg , complexPolar: 1/_0.1Rad }
  
 Or alternatively also support recognizing ISO 8601 datetime?
 
