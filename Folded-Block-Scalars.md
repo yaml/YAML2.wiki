@@ -9,7 +9,7 @@ Folded Block Scalars should be removed from the language. They offer almost no a
 
 NOTE: We should write some tests to see which implementations get this right. 
 
-## Tests
+## Current YAML Behaviour
 
 This:
 
@@ -33,9 +33,11 @@ Produces:
 
     {"x": "foo\n bar\nbaz\n"}
 
-That is probably to precious. It uses a wiki-ish syntaxism that doesn't belong in YAML. No emitter would produce it. And no human would remember how it works. So it is not useful.
+That is probably too precise. It uses a wiki-ish syntaxism that doesn't belong in YAML. No emitter would produce it. And no human would remember how it works. So it is not useful.
 
 ## Proposal to replace folded with new quoting rules
+
+### Proposal 1: Using "
 
 The only thing that folded offers us over quoted folding, is a trailing newline.
 
@@ -90,6 +92,70 @@ This means that when you have a folded paragraph, you don't need to put the firs
 Looks great! We have completely obviated any usefulness of the folded scalar form.
 
 Getting rid of the folded form that nobody really understands, will be a good move for YAML, whose detractors think it is too complicated.
+
+### Proposal 2: Using `::` as block mode declaration, with modifiers commands
+
+Instead of using `|` to indicate newline preserved block scalar and > for folded block scalar, lets use `::` to indicate block mode, then modifiers to change it's behaviour (Default behaviour should be "newline preserved" as that is what most people would expect)
+
+---
+
+	PSUDO-CODE::
+
+		IF `::` THEN // work out which block mode
+		
+			//// Let's avoid too much complexity in parsing logic...
+			//IF `'` THEN explicitly folded block mode (with automatic indent level detection)
+			//IF `"` THEN explicitly newline preserved (with automatic indent level detection)
+			
+			IF ( `\n` then TEXT_CHAR ) OR ( `\n` then `"` ) THEN // detects newline-preserved1 and newline-preserved2
+				explicitly newline preserved ( indent level specified via either `"` ) 
+				
+			IF ( newline then `'`) THEN // detects folded-block1 and folded-block2
+				explicitly folded block mode ( indent level specified ) 
+
+			
+		ELSEIF `:` THEN
+			Might be something else! Keep parsing
+			
+---
+
+	NEWLINEPRESERVED:
+
+		newline-preserved1::
+			This is the default behaviour
+			where it will save all newlines
+			
+		newline-preserved2::
+			"
+				This allows for beginning spaces
+			to be preserved
+			
+	FOLDEDBLOCK:
+
+		folded-block1::
+		    'This is a folded block
+			might as well treat it like this
+			as it is easier to deal with
+			
+		folded-block2::
+			'
+			This is also a folded block,
+			fortunately, since newline is ignored
+			the same parsing logic will work for both 
+			folded-block1 and folded-block2
+
+#### Rejected
+
+First one is not needed due to default behaviour. Second one is rather useless (as this page talks about), since it's not much more work to add a ' on the next line (and thus simplyfy indent detection and parsing logic)
+
+		newline-preserved::"
+			This is the default behaviour
+			where it will save all newlines
+			
+		folded-block::'
+		    This is a folded block
+			might as well treat it like this
+			as it is easier to deal with
 
 ## Comments
 
