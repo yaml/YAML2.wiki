@@ -16,7 +16,7 @@ I think the first option looks most practical. Less chance of confusion with the
 
 -----
 
-    e: !complex(type:rad)  123/_32 # Looks a bit messy.
+    e: !complex(type:rad)  123/_32 # could work?
 
 -----
 
