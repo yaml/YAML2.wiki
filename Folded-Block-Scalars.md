@@ -170,13 +170,14 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 		otherData: 42
 		
 	NEWLINEPRESERVED-experimental2:
-		data:text/html::4
-	<html>
-	This is for preserving newlines, where the source is all the way at the bottom
-	this make it easier to copy paste codes.
-	</html>
+		data:text/html
+		payload::4
+		<html>
+		This is for preserving newlines, where the source is all the way at the bottom
+		this make it easier to copy paste codes.
+		</html>
 		otherData: 42
-		otherDat2: lol	
+		otherDat2: lol
 		
 
 #### Rejected
