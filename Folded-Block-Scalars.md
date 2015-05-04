@@ -124,6 +124,7 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 				read the word after `::` (e.g. `::frontier` would yeild boundary=frontier ) into boundary variable
 				// This functions similar to https://en.wikipedia.org/wiki/MIME#Multipart_messages boundary=frontier 
 				explicitly newline preserved, but keep reading at any indent level 
+				Ignore the first line if its matches '::<var boundary>' (It's optional for setting indent level)
 				(even if it's below parent indent level e.g. indent level 0 )
 				Keep reading in until a matching '::<var boundary>' number of characters (or more) in it's own line is detected at the right indent level,
 				Or end of document
@@ -180,6 +181,7 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 		::____________________________________________________________________________
 			
 		data:text/html::FRONTIER
+		::FRONTIER START
 		<html>
 		This is for preserving newlines, where the source is all the way at the bottom
 		this make it easier to copy paste codes.
@@ -190,6 +192,18 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 		</html>
 		::FRONTIER END
 		
+		data:text/html::FRONTIER
+	::FRONTIER START
+	<html>
+	This is for preserving newlines, where the source is all the way at the bottom
+	this make it easier to copy paste codes.
+	
+	Also nicer for QR codes too.
+	
+	Ruleset: `_` count must match beginning and endpoint.
+	</html>
+	::FRONTIER END
+
 		otherData: 42
 		
 	NEWLINEPRESERVED-experimental2:
