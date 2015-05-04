@@ -107,10 +107,16 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 			//IF `'` THEN explicitly folded block mode (with automatic indent level detection)
 			//IF `"` THEN explicitly newline preserved (with automatic indent level detection)
 			
-			IF ( `\n` then TEXT_CHAR ) OR ( `\n` then `"` ) THEN // detects newline-preserved1 and newline-preserved2
-				explicitly newline preserved ( indent level specified via either `"` ) 
+			IF ( `"` OR (`\n` then ASCII) )  THEN // detects newline-preserved1
+				implied/explicitly newline preserved block mode ( indent level autodetected ) 
+			
+			IF ( `\n` then `"`) THEN // detects newline-preserved2
+				explicitly newline preserved block mode ( indent level specified ) 
 				
-			IF ( `\n` then `'`) THEN // detects folded-block1 and folded-block2
+			IF ( `'` ) THEN // detects folded-block1 
+				implied folded block mode ( indent level autodetected ) 
+			
+			IF ( `\n` then `'`) THEN // detects folded-block2
 				explicitly folded block mode ( indent level specified ) 
 
 			// More experimental proposal 
@@ -145,8 +151,8 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 			
 	FOLDEDBLOCK:
 
-		folded-block1::
-		    'This is a folded block
+		folded-block1::'
+		    This is a folded block
 			might as well treat it like this
 			as it is easier to deal with
 			
