@@ -110,19 +110,22 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 			IF ( `\n` then TEXT_CHAR ) OR ( `\n` then `"` ) THEN // detects newline-preserved1 and newline-preserved2
 				explicitly newline preserved ( indent level specified via either `"` ) 
 				
-			IF ( newline then `'`) THEN // detects folded-block1 and folded-block2
+			IF ( `\n` then `'`) THEN // detects folded-block1 and folded-block2
 				explicitly folded block mode ( indent level specified ) 
 
 			// More experimental proposal 
-			IF ( `'` ) THEN // detects NEWLINEPRESERVED-experimental1
-				explicitly newline preserved ( indent level specified via `_` )
-				but keep reading at any indent level (even if it's below parent indent level e.g. indent level 0 )
-				keep count of starting '_' characters.
-				Keep reading in until a matching '_' number of characters in it's own line is detected at the right indent level
+			IF ( Not (space or `\n` or number) right after `::` (This is your "boundary string") ) THEN // detects NEWLINEPRESERVED-experimental1
+				read the word after `::` (e.g. `::frontier` would yeild boundary=frontier ) into boundary variable
+				// This functions similar to https://en.wikipedia.org/wiki/MIME#Multipart_messages boundary=frontier 
+				explicitly newline preserved, but keep reading at any indent level 
+				(even if it's below parent indent level e.g. indent level 0 )
+				Keep reading in until a matching '::<var boundary>' number of characters (or more) in it's own line is detected at the right indent level,
+				Or end of document
+				( For practicality, it)
 			
 			IF ( NUMBER ) THEN // detects NEWLINEPRESERVED-experimental2
 				read in a specific number of lines as specified by NUMBER
-				good for immutable records
+				good for immutable records. Has speed advantage over the more flexible option above.
 			
 		ELSEIF `:` THEN
 			Might be something else! Keep parsing
@@ -155,27 +158,37 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 			folded-block1 and folded-block2
 	
 	NEWLINEPRESERVED-experimental1:
-		data:text/html::_
-	_____________________________
-	<html>
-	This is for preserving newlines, where the source is all the way at the bottom
-	this make it easier to copy paste codes.
-	
-	Also nicer for QR codes too.
-	
-	Ruleset: `_` count must match beginning and endpoint.
-	</html>
-	_____________________________ 
-	
+		data:text/html::______________________________________________________________
+		<html>
+		This is for preserving newlines, where the source is all the way at the bottom
+		this make it easier to copy paste codes.
+		
+		Also nicer for QR codes too.
+		
+		Ruleset: `_` count must match beginning and endpoint.
+		</html>
+		::____________________________________________________________________________
+			
+		data:text/html::FRONTIER
+		<html>
+		This is for preserving newlines, where the source is all the way at the bottom
+		this make it easier to copy paste codes.
+		
+		Also nicer for QR codes too.
+		
+		Ruleset: `_` count must match beginning and endpoint.
+		</html>
+		::FRONTIER END
+		
 		otherData: 42
 		
 	NEWLINEPRESERVED-experimental2:
-		data:text/html
-		payload::4
+		data:text/html::4
 		<html>
 		This is for preserving newlines, where the source is all the way at the bottom
 		this make it easier to copy paste codes.
 		</html>
+		
 		otherData: 42
 		otherDat2: lol
 		
