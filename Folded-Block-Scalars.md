@@ -201,7 +201,15 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 		
 		otherData: 42
 		otherDat2: lol
-		
+
+	NEWLINEPRESERVED-experimental3:
+		data:text/html::
+		<html>
+		This is for preserving newlines, where the source is all the way at the bottom
+		this make it easier to copy paste codes.
+		</html>
+
+		//END OF DOCUMENT SIGNAL HERE
 
 ## Comments
 
