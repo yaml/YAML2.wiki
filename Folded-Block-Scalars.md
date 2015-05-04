@@ -203,19 +203,6 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 		otherDat2: lol
 		
 
-#### Rejected
-
-First one is not needed due to default behaviour. Second one is rather useless (as this page talks about), since it's not much more work to add a ' on the next line (and thus simplyfy indent detection and parsing logic)
-
-		newline-preserved::"
-			This is the default behaviour
-			where it will save all newlines
-			
-		folded-block::'
-		    This is a folded block
-			might as well treat it like this
-			as it is easier to deal with
-
 ## Comments
 
 At first read, your conclusion seems like a nice one. But then that trailing quote strikes me as out of place relative the the first, and I start to wonder did we really gain anything in this trade.
