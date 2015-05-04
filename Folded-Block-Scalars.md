@@ -143,6 +143,10 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 		newline-preserved1::
 			This is the default behaviour
 			where it will save all newlines
+
+		newline-preserved1-alt::"
+			Same behaviour
+			as the above
 			
 		newline-preserved2::
 			"
