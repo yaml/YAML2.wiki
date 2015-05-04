@@ -16,7 +16,16 @@ I think the first option looks most practical. Less chance of confusion with the
 
 -----
 
-    e: !complex(type:rad)  123/_32 # could work?
+Hmmm... This looks like it could actually work. Not sure if want more complicated than Key:value however
+
+    e: !complex{type:rad}  123/_32 # could work?
+
+Otherwise you get something weird like:
+
+    e: !complex{type:rad,markup:{color:red,font:32}}  123/_32 
+
+Might end up getting rather messy, if people add weird metadata in type declaration. But then again, it might not matter if it lets this format become rather flexible without making the parser too complex (after all, its just inline "json" like syntax).
+
 
 -----
 
