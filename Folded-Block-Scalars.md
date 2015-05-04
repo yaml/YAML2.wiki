@@ -176,7 +176,6 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 		
 		Also nicer for QR codes too.
 		
-		Ruleset: `_` count must match beginning and endpoint.
 		</html>
 		::____________________________________________________________________________
 			
@@ -188,7 +187,6 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 		
 		Also nicer for QR codes too.
 		
-		Ruleset: `_` count must match beginning and endpoint.
 		</html>
 		::FRONTIER END
 		
@@ -200,7 +198,6 @@ Instead of using `|` to indicate newline preserved block scalar and > for folded
 	
 	Also nicer for QR codes too.
 	
-	Ruleset: `_` count must match beginning and endpoint.
 	</html>
 	::FRONTIER END
 
