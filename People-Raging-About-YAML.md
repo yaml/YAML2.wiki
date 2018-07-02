@@ -54,3 +54,9 @@ http://discuss.fogcreek.com/joelonsoftware3/default.asp?cmd=show&ixPost=75388&ix
 
 * Lack of descriptors. - Philo
 * Lack of tabs support
+
+-----
+
+https://github.com/cblp/yaml-sucks
+
+* Consistently inconsistent standard library implementations
