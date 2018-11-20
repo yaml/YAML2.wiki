@@ -1,4 +1,4 @@
-Collection of link of people commenting on why YAML sucks. All found from google search term "yaml sucks"
+Collection of links of people commenting on why YAML sucks. All found from google search term "yaml sucks"
 
 Please provide a dot point summary about what people hated.
 
